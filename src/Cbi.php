@@ -28,6 +28,24 @@ enum Cbi: string
     /** @see https://icones.js.org/collection/cbi?icon=cbi:3d-filament */
     case _3dFilament = 'cbi:3d-filament';
 
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:3d-printer-corexy */
+    case _3dPrinterCorexy = 'cbi:3d-printer-corexy';
+
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:3d-printer-corexy-multimaterial */
+    case _3dPrinterCorexyMultimaterial = 'cbi:3d-printer-corexy-multimaterial';
+
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:3d-printer-dryer */
+    case _3dPrinterDryer = 'cbi:3d-printer-dryer';
+
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:3d-printer-extruder */
+    case _3dPrinterExtruder = 'cbi:3d-printer-extruder';
+
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:3d-printer-hotend */
+    case _3dPrinterHotend = 'cbi:3d-printer-hotend';
+
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:3d-printer-nozzle */
+    case _3dPrinterNozzle = 'cbi:3d-printer-nozzle';
+
     /** @see https://icones.js.org/collection/cbi?icon=cbi:3dprinter-printing */
     case _3dprinterPrinting = 'cbi:3dprinter-printing';
 
@@ -544,6 +562,9 @@ enum Cbi: string
     /** @see https://icones.js.org/collection/cbi?icon=cbi:bento-pdf */
     case BentoPdf = 'cbi:bento-pdf';
 
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:bespok3d */
+    case Bespok3d = 'cbi:bespok3d';
+
     /** @see https://icones.js.org/collection/cbi?icon=cbi:beyond */
     case Beyond = 'cbi:beyond';
 
@@ -561,6 +582,12 @@ enum Cbi: string
 
     /** @see https://icones.js.org/collection/cbi?icon=cbi:binge */
     case Binge = 'cbi:binge';
+
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:biqu */
+    case Biqu = 'cbi:biqu';
+
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:biqu-panda-breath */
+    case BiquPandaBreath = 'cbi:biqu-panda-breath';
 
     /** @see https://icones.js.org/collection/cbi?icon=cbi:bitcoin-btc */
     case BitcoinBtc = 'cbi:bitcoin-btc';
@@ -1540,6 +1567,33 @@ enum Cbi: string
     /** @see https://icones.js.org/collection/cbi?icon=cbi:elec-blanket */
     case ElecBlanket = 'cbi:elec-blanket';
 
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:elegoo */
+    case Elegoo = 'cbi:elegoo';
+
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:elegoo-centauri */
+    case ElegooCentauri = 'cbi:elegoo-centauri';
+
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:elegoo-centauri-2 */
+    case ElegooCentauri_2 = 'cbi:elegoo-centauri-2';
+
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:elegoo-centauri-2-combo */
+    case ElegooCentauri_2Combo = 'cbi:elegoo-centauri-2-combo';
+
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:elegoo-centauri-carbon */
+    case ElegooCentauriCarbon = 'cbi:elegoo-centauri-carbon';
+
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:elegoo-centauri-carbon-2 */
+    case ElegooCentauriCarbon_2 = 'cbi:elegoo-centauri-carbon-2';
+
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:elegoo-m1-ultra */
+    case ElegooM1Ultra = 'cbi:elegoo-m1-ultra';
+
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:elegoo-neptune-4 */
+    case ElegooNeptune_4 = 'cbi:elegoo-neptune-4';
+
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:elegoo-orangestorm-giga */
+    case ElegooOrangestormGiga = 'cbi:elegoo-orangestorm-giga';
+
     /** @see https://icones.js.org/collection/cbi?icon=cbi:elgato-key-light */
     case ElgatoKeyLight = 'cbi:elgato-key-light';
 
@@ -1653,6 +1707,9 @@ enum Cbi: string
 
     /** @see https://icones.js.org/collection/cbi?icon=cbi:fiat */
     case Fiat = 'cbi:fiat';
+
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:filaman */
+    case Filaman = 'cbi:filaman';
 
     /** @see https://icones.js.org/collection/cbi?icon=cbi:fingerbot */
     case Fingerbot = 'cbi:fingerbot';
@@ -2326,6 +2383,15 @@ enum Cbi: string
     /** @see https://icones.js.org/collection/cbi?icon=cbi:immich */
     case Immich = 'cbi:immich';
 
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:infimech */
+    case Infimech = 'cbi:infimech';
+
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:infimech-mx */
+    case InfimechMx = 'cbi:infimech-mx';
+
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:infimech-mx-pro */
+    case InfimechMxPro = 'cbi:infimech-mx-pro';
+
     /** @see https://icones.js.org/collection/cbi?icon=cbi:infiniti */
     case Infiniti = 'cbi:infiniti';
 
@@ -2470,6 +2536,9 @@ enum Cbi: string
     /** @see https://icones.js.org/collection/cbi?icon=cbi:klara */
     case Klara = 'cbi:klara';
 
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:klipper */
+    case Klipper = 'cbi:klipper';
+
     /** @see https://icones.js.org/collection/cbi?icon=cbi:knx */
     case Knx = 'cbi:knx';
 
@@ -2550,6 +2619,9 @@ enum Cbi: string
 
     /** @see https://icones.js.org/collection/cbi?icon=cbi:levoit-air-purifier */
     case LevoitAirPurifier = 'cbi:levoit-air-purifier';
+
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:levoit-vital-200s */
+    case LevoitVital_200s = 'cbi:levoit-vital-200s';
 
     /** @see https://icones.js.org/collection/cbi?icon=cbi:lexus */
     case Lexus = 'cbi:lexus';
@@ -3295,6 +3367,9 @@ enum Cbi: string
     /** @see https://icones.js.org/collection/cbi?icon=cbi:orbi */
     case Orbi = 'cbi:orbi';
 
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:orca-slicer */
+    case OrcaSlicer = 'cbi:orca-slicer';
+
     /** @see https://icones.js.org/collection/cbi?icon=cbi:other-reading */
     case OtherReading = 'cbi:other-reading';
 
@@ -3748,8 +3823,20 @@ enum Cbi: string
     /** @see https://icones.js.org/collection/cbi?icon=cbi:proxmox */
     case Proxmox = 'cbi:proxmox';
 
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:prusa */
+    case Prusa = 'cbi:prusa';
+
     /** @see https://icones.js.org/collection/cbi?icon=cbi:prusa-core */
     case PrusaCore = 'cbi:prusa-core';
+
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:prusa-core-indx */
+    case PrusaCoreIndx = 'cbi:prusa-core-indx';
+
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:prusa-core-plus */
+    case PrusaCorePlus = 'cbi:prusa-core-plus';
+
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:prusa-core-plus-indx */
+    case PrusaCorePlusIndx = 'cbi:prusa-core-plus-indx';
 
     /** @see https://icones.js.org/collection/cbi?icon=cbi:prusa-mini */
     case PrusaMini = 'cbi:prusa-mini';
@@ -3760,8 +3847,14 @@ enum Cbi: string
     /** @see https://icones.js.org/collection/cbi?icon=cbi:prusa-mk4 */
     case PrusaMk4 = 'cbi:prusa-mk4';
 
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:prusa-slicer */
+    case PrusaSlicer = 'cbi:prusa-slicer';
+
     /** @see https://icones.js.org/collection/cbi?icon=cbi:prusa-xl */
     case PrusaXl = 'cbi:prusa-xl';
+
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:prusa-xl-enclosure */
+    case PrusaXlEnclosure = 'cbi:prusa-xl-enclosure';
 
     /** @see https://icones.js.org/collection/cbi?icon=cbi:pulse */
     case Pulse = 'cbi:pulse';
@@ -4513,6 +4606,15 @@ enum Cbi: string
     /** @see https://icones.js.org/collection/cbi?icon=cbi:snapcast */
     case Snapcast = 'cbi:snapcast';
 
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:snapmaker */
+    case Snapmaker = 'cbi:snapmaker';
+
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:snapmaker-u1 */
+    case SnapmakerU1 = 'cbi:snapmaker-u1';
+
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:snapmaker-u1-top-cover */
+    case SnapmakerU1TopCover = 'cbi:snapmaker-u1-top-cover';
+
     /** @see https://icones.js.org/collection/cbi?icon=cbi:snes */
     case Snes = 'cbi:snes';
 
@@ -4644,6 +4746,9 @@ enum Cbi: string
 
     /** @see https://icones.js.org/collection/cbi?icon=cbi:splitdoor-open */
     case SplitdoorOpen = 'cbi:splitdoor-open';
+
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:spoolman */
+    case Spoolman = 'cbi:spoolman';
 
     /** @see https://icones.js.org/collection/cbi?icon=cbi:spooly */
     case Spooly = 'cbi:spooly';
@@ -4785,6 +4890,9 @@ enum Cbi: string
 
     /** @see https://icones.js.org/collection/cbi?icon=cbi:sump-pump */
     case SumpPump = 'cbi:sump-pump';
+
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:sunex-fish-s15-200 */
+    case SunexFishS15_200 = 'cbi:sunex-fish-s15-200';
 
     /** @see https://icones.js.org/collection/cbi?icon=cbi:sunsynk */
     case Sunsynk = 'cbi:sunsynk';

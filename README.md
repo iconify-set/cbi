@@ -47,7 +47,7 @@ To render these icons in a Laravel app, install it alongside [Laravel Iconify AP
 | | |
 |---|---|
 | Iconify prefix | `cbi` |
-| Icons | 1,826 |
+| Icons | 1,862 |
 | Deprecated icons | 5 (hidden by Iconify, still rendered) |
 | Author | [Emanuele & rchiileea](https://github.com/elax46/custom-brand-icons) |
 | License | [CC BY-NC-SA 4.0](https://github.com/elax46/custom-brand-icons/blob/main/LICENSE) (`CC-BY-NC-SA-4.0`) |
