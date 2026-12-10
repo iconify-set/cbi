@@ -253,6 +253,9 @@ enum Cbi: string
     /** @see https://icones.js.org/collection/cbi?icon=cbi:appletv-sim */
     case AppletvSim = 'cbi:appletv-sim';
 
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:aqara */
+    case Aqara = 'cbi:aqara';
+
     /** @see https://icones.js.org/collection/cbi?icon=cbi:aqara-a100 */
     case AqaraA100 = 'cbi:aqara-a100';
 
@@ -1435,6 +1438,9 @@ enum Cbi: string
     /** @see https://icones.js.org/collection/cbi?icon=cbi:dreame */
     case Dreame = 'cbi:dreame';
 
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:dreame-logo */
+    case DreameLogo = 'cbi:dreame-logo';
+
     /** @see https://icones.js.org/collection/cbi?icon=cbi:driveway */
     case Driveway = 'cbi:driveway';
 
@@ -2248,8 +2254,17 @@ enum Cbi: string
     /** @see https://icones.js.org/collection/cbi?icon=cbi:icloud */
     case Icloud = 'cbi:icloud';
 
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:ikea */
+    case Ikea = 'cbi:ikea';
+
     /** @see https://icones.js.org/collection/cbi?icon=cbi:ikea-5-spot */
     case Ikea_5Spot = 'cbi:ikea-5-spot';
+
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:ikea-bilresa-dual-button */
+    case IkeaBilresaDualButton = 'cbi:ikea-bilresa-dual-button';
+
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:ikea-bilresa-scroll-wheel */
+    case IkeaBilresaScrollWheel = 'cbi:ikea-bilresa-scroll-wheel';
 
     /** @see https://icones.js.org/collection/cbi?icon=cbi:ikea-blind-closed */
     case IkeaBlindClosed = 'cbi:ikea-blind-closed';
@@ -2281,6 +2296,9 @@ enum Cbi: string
     /** @see https://icones.js.org/collection/cbi?icon=cbi:ikea-fornuftig */
     case IkeaFornuftig = 'cbi:ikea-fornuftig';
 
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:ikea-grillplats */
+    case IkeaGrillplats = 'cbi:ikea-grillplats';
+
     /** @see https://icones.js.org/collection/cbi?icon=cbi:ikea-gunnarp-panel */
     case IkeaGunnarpPanel = 'cbi:ikea-gunnarp-panel';
 
@@ -2304,6 +2322,12 @@ enum Cbi: string
 
     /** @see https://icones.js.org/collection/cbi?icon=cbi:ikea-jakobsbyn */
     case IkeaJakobsbyn = 'cbi:ikea-jakobsbyn';
+
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:ikea-kajplats-e14-clear */
+    case IkeaKajplatsE14Clear = 'cbi:ikea-kajplats-e14-clear';
+
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:ikea-kajplats-gu10 */
+    case IkeaKajplatsGu10 = 'cbi:ikea-kajplats-gu10';
 
     /** @see https://icones.js.org/collection/cbi?icon=cbi:ikea-kallax1 */
     case IkeaKallax1 = 'cbi:ikea-kallax1';
@@ -2329,8 +2353,14 @@ enum Cbi: string
     /** @see https://icones.js.org/collection/cbi?icon=cbi:ikea-musik-vertical */
     case IkeaMusikVertical = 'cbi:ikea-musik-vertical';
 
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:ikea-myggbett */
+    case IkeaMyggbett = 'cbi:ikea-myggbett';
+
     /** @see https://icones.js.org/collection/cbi?icon=cbi:ikea-paparlamp */
     case IkeaPaparlamp = 'cbi:ikea-paparlamp';
+
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:ikea-parasoll */
+    case IkeaParasoll = 'cbi:ikea-parasoll';
 
     /** @see https://icones.js.org/collection/cbi?icon=cbi:ikea-pilskott */
     case IkeaPilskott = 'cbi:ikea-pilskott';
@@ -3919,6 +3949,9 @@ enum Cbi: string
     /** @see https://icones.js.org/collection/cbi?icon=cbi:raspberry-pi */
     case RaspberryPi = 'cbi:raspberry-pi';
 
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:raychem */
+    case Raychem = 'cbi:raychem';
+
     /** @see https://icones.js.org/collection/cbi?icon=cbi:rbb1 */
     case Rbb1 = 'cbi:rbb1';
 
@@ -4663,6 +4696,9 @@ enum Cbi: string
     /** @see https://icones.js.org/collection/cbi?icon=cbi:sonoff-0p1 */
     case Sonoff_0p1 = 'cbi:sonoff-0p1';
 
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:sonoff-logo */
+    case SonoffLogo = 'cbi:sonoff-logo';
+
     /** @see https://icones.js.org/collection/cbi?icon=cbi:sonos */
     case Sonos = 'cbi:sonos';
 
@@ -4980,6 +5016,9 @@ enum Cbi: string
 
     /** @see https://icones.js.org/collection/cbi?icon=cbi:tap-dial */
     case TapDial = 'cbi:tap-dial';
+
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:tapo-logo */
+    case TapoLogo = 'cbi:tapo-logo';
 
     /** @see https://icones.js.org/collection/cbi?icon=cbi:target */
     case Target = 'cbi:target';
