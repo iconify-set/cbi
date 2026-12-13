@@ -47,10 +47,10 @@ To render these icons in a Laravel app, install it alongside [Laravel Iconify AP
 | | |
 |---|---|
 | Iconify prefix | `cbi` |
-| Icons | 1,875 |
+| Icons | 1,884 |
 | Deprecated icons | 5 (hidden by Iconify, still rendered) |
-| Author | [Emanuele & rchiileea](https://github.com/elax46/custom-brand-icons) |
-| License | [CC BY-NC-SA 4.0](https://github.com/elax46/custom-brand-icons/blob/main/LICENSE) (`CC-BY-NC-SA-4.0`) |
+| Author | [Emanuele](https://github.com/elax46/custom-brand-icons) |
+| License | [MIT](https://github.com/elax46/custom-brand-icons/blob/main/LICENSE) (`MIT`) |
 | Category | Logos |
 | Colors | Monotone (uses `currentColor`) |
 | Tags | Precise Shapes, Has Padding |
@@ -65,4 +65,4 @@ To render these icons in a Laravel app, install it alongside [Laravel Iconify AP
 
 ## License
 
-The icons are made by [Emanuele & rchiileea](https://github.com/elax46/custom-brand-icons) and licensed under [CC BY-NC-SA 4.0](https://github.com/elax46/custom-brand-icons/blob/main/LICENSE) (`CC-BY-NC-SA-4.0`). The same license applies to this package.
+The icons are made by [Emanuele](https://github.com/elax46/custom-brand-icons) and licensed under [MIT](https://github.com/elax46/custom-brand-icons/blob/main/LICENSE) (`MIT`). The same license applies to this package.

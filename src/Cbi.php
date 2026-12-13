@@ -1516,6 +1516,9 @@ enum Cbi: string
     /** @see https://icones.js.org/collection/cbi?icon=cbi:echo-dot-gen-4-clock */
     case EchoDotGen_4Clock = 'cbi:echo-dot-gen-4-clock';
 
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:echo-dot-max */
+    case EchoDotMax = 'cbi:echo-dot-max';
+
     /** @see https://icones.js.org/collection/cbi?icon=cbi:echo-flex */
     case EchoFlex = 'cbi:echo-flex';
 
@@ -1531,6 +1534,9 @@ enum Cbi: string
     /** @see https://icones.js.org/collection/cbi?icon=cbi:echo-show-10 */
     case EchoShow_10 = 'cbi:echo-show-10';
 
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:echo-show-11 */
+    case EchoShow_11 = 'cbi:echo-show-11';
+
     /** @see https://icones.js.org/collection/cbi?icon=cbi:echo-show-15 */
     case EchoShow_15 = 'cbi:echo-show-15';
 
@@ -1543,6 +1549,9 @@ enum Cbi: string
     /** @see https://icones.js.org/collection/cbi?icon=cbi:echo-show-8-gen-2 */
     case EchoShow_8Gen_2 = 'cbi:echo-show-8-gen-2';
 
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:echo-show-8-gen-4 */
+    case EchoShow_8Gen_4 = 'cbi:echo-show-8-gen-4';
+
     /** @see https://icones.js.org/collection/cbi?icon=cbi:echo-show-8-group */
     case EchoShow_8Group = 'cbi:echo-show-8-group';
 
@@ -1551,6 +1560,9 @@ enum Cbi: string
 
     /** @see https://icones.js.org/collection/cbi?icon=cbi:echo-studio-2nd */
     case EchoStudio_2nd = 'cbi:echo-studio-2nd';
+
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:echo-studio-gen-3 */
+    case EchoStudioGen_3 = 'cbi:echo-studio-gen-3';
 
     /** @see https://icones.js.org/collection/cbi?icon=cbi:econt */
     case Econt = 'cbi:econt';
@@ -2259,6 +2271,21 @@ enum Cbi: string
 
     /** @see https://icones.js.org/collection/cbi?icon=cbi:ikea-5-spot */
     case Ikea_5Spot = 'cbi:ikea-5-spot';
+
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:ikea-alpstuga-air-quality */
+    case IkeaAlpstugaAirQuality = 'cbi:ikea-alpstuga-air-quality';
+
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:ikea-alpstuga-co2 */
+    case IkeaAlpstugaCo2 = 'cbi:ikea-alpstuga-co2';
+
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:ikea-alpstuga-humidity */
+    case IkeaAlpstugaHumidity = 'cbi:ikea-alpstuga-humidity';
+
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:ikea-alpstuga-pm25 */
+    case IkeaAlpstugaPm25 = 'cbi:ikea-alpstuga-pm25';
+
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:ikea-alpstuga-temperature */
+    case IkeaAlpstugaTemperature = 'cbi:ikea-alpstuga-temperature';
 
     /** @see https://icones.js.org/collection/cbi?icon=cbi:ikea-bilresa-dual-button */
     case IkeaBilresaDualButton = 'cbi:ikea-bilresa-dual-button';
