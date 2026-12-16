@@ -2374,6 +2374,9 @@ enum Cbi: string
     /** @see https://icones.js.org/collection/cbi?icon=cbi:ikea-kallax8 */
     case IkeaKallax8 = 'cbi:ikea-kallax8';
 
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:ikea-lampan */
+    case IkeaLampan = 'cbi:ikea-lampan';
+
     /** @see https://icones.js.org/collection/cbi?icon=cbi:ikea-musik-horizontal */
     case IkeaMusikHorizontal = 'cbi:ikea-musik-horizontal';
 
@@ -2382,6 +2385,9 @@ enum Cbi: string
 
     /** @see https://icones.js.org/collection/cbi?icon=cbi:ikea-myggbett */
     case IkeaMyggbett = 'cbi:ikea-myggbett';
+
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:ikea-navlinge */
+    case IkeaNavlinge = 'cbi:ikea-navlinge';
 
     /** @see https://icones.js.org/collection/cbi?icon=cbi:ikea-paparlamp */
     case IkeaPaparlamp = 'cbi:ikea-paparlamp';
