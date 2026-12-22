@@ -3109,6 +3109,9 @@ enum Cbi: string
     /** @see https://icones.js.org/collection/cbi?icon=cbi:n64 */
     case N64 = 'cbi:n64';
 
+    /** @see https://icones.js.org/collection/cbi?icon=cbi:nano-xno */
+    case NanoXno = 'cbi:nano-xno';
+
     /** @see https://icones.js.org/collection/cbi?icon=cbi:nanoleaf */
     case Nanoleaf = 'cbi:nanoleaf';
 
